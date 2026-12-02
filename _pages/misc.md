@@ -283,6 +283,23 @@ toc_sticky: true
 
 ## 2026 &#126; 2030 {#trips-2021-2030}
 
+<h3>2027</h3>
+
+<h4>Jan</h4>
+
+- biz trip to Las Vegas &ndash; 1 night; invited by The Welcome (더웰컴) to AI 청년인재 토크콘서트 @ [CES 2027](https://www.ces.tech/){:target="_blank"} as a panelist
+	- 06-Jan-2027 PST ~ 07-Jan-2027 PST
+	- flight
+		&ndash; Southwest 3538
+		&ndash; from SJC @ 12pm to LAS @ 1:30pm on 06-Jan-2027 PST
+		(1h 30m)
+	- return flight
+		&ndash; Southwest 1705
+		&ndash; from LAS @ 5:35pm to SJC @ 7:05pm on 07-Jan-2027 PST
+		(1h 30m)
+	- stay @ [Flamingo Las Vegas Hotel & Casino](https://www.caesars.com/flamingo-las-vegas){:target="_blank"}
+		&ndash; [map](https://www.google.com/maps/search/?api=1&query=Flamingo+Las+Vegas+Hotel+%26+Casino){:target="_blank"}
+
 <h3>2026</h3>
 
 <h4>Aug</h4>
