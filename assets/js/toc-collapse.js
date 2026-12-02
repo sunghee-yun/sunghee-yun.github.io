@@ -80,12 +80,14 @@
       if (arrow) arrow.click();
     });
 
-	// Also expand 2026 under Seminars
-    var link2026 = tocMenu.querySelector('a[href="#sem-2026"]');
-    if (link2026) {
-      var li2026 = link2026.closest('li[data-toc-open]');
-      if (li2026) { var a = li2026.querySelector('.toc-arrow'); if (a) a.click(); }
-    }
+	// Also expand the latest years under Seminars
+    ['#sem-2027', '#sem-2026'].forEach(function (href) {
+      var link = tocMenu.querySelector('a[href="' + href + '"]');
+      if (link) {
+        var li = link.closest('li[data-toc-open]');
+        if (li) { var a = li.querySelector('.toc-arrow'); if (a) a.click(); }
+      }
+    });
   }
 
   if (document.readyState === 'loading') {
