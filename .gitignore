@@ -8,6 +8,7 @@ Gemfile.lock
 vendor/
 .DS_Store
 .idea/
+.claude/
 *.log
 .*.swp
 __pycache__/
