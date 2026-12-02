@@ -354,14 +354,14 @@ toc_sticky: true
 - biz trip to Austin, Texas for [Texas A&amp;M &amp; KSEA Austin Chapter Special AI Lectures](/#ksea-austin-ai-talk-feb-2026)
 	&ndash;
 	3 nights
-	- 11-Feb-2026 PST ~ 14-Feb-2025 PST &ndash; [flight invoice](/resource/trips/2026-02 - Austin, Texas/www.expedia.com-egti-2JI-17D-4PL9.pdf){:target="_blank"}
+	- 11-Feb-2026 PST ~ 14-Feb-2026 PST &ndash; [flight invoice](/resource/trips/2026-02 - Austin, Texas/www.expedia.com-egti-2JI-17D-4PL9.pdf){:target="_blank"}
 	- flight
 		&ndash; United 717
 		&ndash; from SFO @ ~~11:20am~~ 12:20pm 11-Feb-2026 PST to AUS-Austin-Bergstrom Intl. @ ~~4:53pm~~ 5:51pm on 11-Feb-2026 CST
 		(3h ~~33m~~ 31m)
 	- return flight
 		&ndash; United 292
-		&ndash; from AUS-Austin-Bergstrom Intl. @ ~~5:58pm~~ 5:50pm 14-Feb-2026 SFO to SJC @ ~~8:08pm~~ 7:45pm on 14-Feb-2026 PST
+		&ndash; from AUS-Austin-Bergstrom Intl. @ ~~5:58pm~~ 5:50pm 14-Feb-2026 CST to SFO @ ~~8:08pm~~ 7:45pm on 14-Feb-2026 PST
 		(~~4h 10m~~ 3h 55m)
 	- stay @ Seungho's house in [Austin, Texas](https://maps.app.goo.gl/eFDegyVL3tssCPSj6){:target="_blank"}
 
@@ -560,14 +560,14 @@ toc_sticky: true
 <h4>Jul</h4>
 
 - Family trip to NYC &ndash; 6 nights
-	- 19-Jul-2025 PDT ~ 25-Aug-2025 PDT
+	- 19-Jul-2025 PDT ~ 25-Jul-2025 PDT
 	- [flight](/resource/trips/2025-07 - NYC/Booking Confirmation – United Airlines.pdf)
 		&ndash; UA 2626
 		&ndash; from SFO @ <s>4:20pm</s> 5:16pm on 19-Jul-2025 PDT to EWR @ <s>1:05am</s> 1:43am on 20-Jul-2025 EDT
 		(5h 45m)
 	- [return flight](/resource/trips/2025-07 - NYC/Booking Confirmation – United Airlines.pdf)
 		&ndash; United 2328
-		&ndash; from EWR @ 3:55pm EDT to SFO @ 7:04pm PDT on 25-Aug-2025
+		&ndash; from EWR @ 3:55pm EDT to SFO @ 7:04pm PDT on 25-Jul-2025
 		(6h 9m)
 	- stay @ [Jisun's home, Scarsdale, NY](https://maps.app.goo.gl/EgzEBKAEsukPLgdQ7)
 
@@ -619,7 +619,7 @@ toc_sticky: true
 		(12h 30m)
 	- [return flight](/resource/trips/2025-05 - Seoul/www.expedia.com-egti-2H4-5WB-XXCN.pdf)
 		&ndash; United 892
-		&ndash; from ICN @ 4:50pm KST to SFO @ 11:50am PST on 31-May-2025
+		&ndash; from ICN @ 4:50pm KST to SFO @ 11:50am PDT on 31-May-2025
 		(11h)
 	- stay @ [가락동](https://naver.me/xMjVc5Yq)
 
@@ -633,7 +633,7 @@ toc_sticky: true
 		(12h 30m)
 	- [return flight](/resource/trips/2025-04 - Seoul/www.expedia.com-egti-ZL2-BMF-4Y4N.pdf)
 		&ndash; United 892
-		&ndash; from ICN @ <s>4:50pm</s> 6:24pm KST to SFO @ <s>11:30am</s> 12:46pm PST on 11-May-2025
+		&ndash; from ICN @ <s>4:50pm</s> 6:24pm KST to SFO @ <s>11:30am</s> 12:46pm PDT on 11-May-2025
 		(10h 40m)
 	- stay @ [가락동](https://naver.me/xMjVc5Yq)
 	- 1 day trip to Pohang for AI Seminar @ POSTECH
