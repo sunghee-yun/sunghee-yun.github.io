@@ -1,7 +1,7 @@
 ---
 layout: single
 author_profile: true
-title: "Seminars, lectures, consultations &amp; insight-sharing sessions"
+title: "Special lectures, Seminars, Panel Discussions, and Consultations"
 permalink: /seminars
 toc: true
 toc_label: "&nbsp;Table of Contents"
