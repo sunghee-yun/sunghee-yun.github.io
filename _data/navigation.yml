@@ -1,4 +1,6 @@
 main:
+  - title: "misc"
+    url: /misc
   - title: "about"
     url: /about
 #  - title: "activities"
@@ -31,7 +33,5 @@ main:
     url: /music
 #  - title: "todo"
 #    url: /todo-list
-#  - title: "misc"
-#    url: /misc
   - title: "SGS"
     url: /salzburg-global-seminar
