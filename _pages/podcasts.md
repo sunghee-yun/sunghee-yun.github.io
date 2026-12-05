@@ -303,7 +303,7 @@ Podcasts (created by AI) about [my (video) Riverside the Ground Up podcast](/#po
 	</div>
 </div>
 
-<h1 id="sem">Special lectures, Seminars, Panel Discussions, and Consultations</h1>
+<h1 id="sem">Special Lectures, Seminars, Panel Discussions, and Consultations</h1>
 
 <div class="img-container-justified">
 	<div id="podcast-seminars-video-01" style="width: 49%; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: 20px 0; display: inline-block; vertical-align: top;">

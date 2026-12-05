@@ -1,7 +1,7 @@
 ---
 layout: single
 author_profile: true
-title: "Special lectures, Seminars, Panel Discussions, and Consultations"
+title: "Special Lectures, Seminars, Panel Discussions, and Consultations"
 permalink: /seminars
 toc: true
 toc_label: "&nbsp;Table of Contents"
