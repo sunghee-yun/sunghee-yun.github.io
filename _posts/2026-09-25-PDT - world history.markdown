@@ -1,6 +1,6 @@
 ---
 date: Fri Sep 25 21:45:47 PDT 2026
-last_modified_at: Sat Sep 26 02:15:32 PDT 2026
+last_modified_at: Wed Oct 28 00:09:54 PDT 2026
 permalink: /history/world-history/summary
 layout: single
 title: "World History (Korean)"
@@ -52,6 +52,9 @@ updated: {{ page.last_modified_at| date: "%d-%b-%Y" }}
 | [Facebook](https://www.facebook.com/sharer/sharer.php?u={{ site.url }}{{ site.baseurl }}{{ page.url }})
 
 [English version](/history/world-history/summary-en)
+
+이 페이지는 **사전**(찾아볼 때)이다. 공부용 가로 인덱스는 [못 10개](/history/wh/pegs), 연습 기록은 [인출 연습 로그](/history/wh/log).
+{: .notice--info}
 
 각 문명·지역별로 따로 표를 두었다. 동아시아 → 오리엔트 → 지중해 → 게르만·서유럽 → 이란·이슬람 → 유목민·몽골·인도 → 아메리카 순.
 
