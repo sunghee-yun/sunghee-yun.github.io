@@ -158,8 +158,14 @@
       reveal(decodeURIComponent(location.hash.slice(1)));
     });
 
-    // Everything starts closed (Sunghee, 2026-12-04): the seminars section
-    // shows only its heading until opened, here or in the table of contents.
+    // On load (Sunghee, 2026-12-04): the top-level sections are open and
+    // every year under them is closed, on the page and in the table of
+    // contents alike.
+    tocMenu.querySelectorAll(':scope > li[data-toc-open]').forEach(function (li) {
+      var link = li.querySelector('a');
+      var id = link && decodeURIComponent((link.getAttribute('href') || '').replace(/^#/, ''));
+      if (sections[id]) sections[id].set(true);
+    });
 
     // Arrived with an address like /#sem-2024-jun: open it and go there.
     if (location.hash) {
