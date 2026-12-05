@@ -9,7 +9,7 @@ toc_sticky: true
 last_modified_at: Thu Jan  1 22:11:56 PST 2026
 ---
 
-{% comment %}<!-- links to Audible, Amazon and the book photos hidden on 2026-12-04: remove the comment and endcomment tags around each link to bring them back -->{% endcomment %}
+{% comment %}<!-- links to Audible, Amazon and the book photos, and the smiley icon, hidden on 2026-12-04: remove the comment and endcomment tags around each one to bring them back -->{% endcomment %}
 
 <h1 id="listening-or-reading">Listening or Reading</h1>
 
@@ -82,7 +82,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 </ul>
 
 
-<h1 id="feel-like-i-have-to-but-no-fun">Feel like I have to, but it's not that much <img width=16 height=16 src="/resource/favicons/smileys/smiley 03.png" width="35" height="35"></h1>
+<h1 id="feel-like-i-have-to-but-no-fun">Feel like I have to, but it's not that much {% comment %}<img width=16 height=16 src="/resource/favicons/smileys/smiley 03.png" width="35" height="35">{% endcomment %}</h1>
 
 <ul>
 <li>
