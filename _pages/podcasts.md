@@ -262,7 +262,7 @@ Podcasts (created by AI) about [my (video) Riverside the Ground Up podcast](/#po
 	</div>
 </div>
 
-<h1 id="piano">My Piano Story - Finding Joy in Every Note</h1>
+<h1 id="piano">Prima Vista - My Life at the Piano</h1>
 
 <div class="img-container-justified">
 	<div style="width: 32%; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: 20px 0;">
