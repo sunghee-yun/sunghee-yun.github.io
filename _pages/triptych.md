@@ -33,7 +33,7 @@ updated: {{ page.last_modified_at| date: "%d-%b-%Y" }}
 
 # Three Trilogy Articles
 
-# Inevitabilities
+# Inevitabilities Trilogy
 
 **[{{ inevitabilities_trilogy.title }}]({{ inevitabilities_trilogy.url }}){:target="_blank"}** ({{ inevitabilities_trilogy.date | date: "%d-%b-%Y" }})
 
@@ -41,7 +41,7 @@ updated: {{ page.last_modified_at| date: "%d-%b-%Y" }}
 - [{{ inevitabilities.title }}]({{ inevitabilities.url }}){:target="_blank"} ({{ inevitabilities.date | date: "%d-%b-%Y" }})
 - [{{ shadow_prices.title }}]({{ shadow_prices.url }}){:target="_blank"} ({{ shadow_prices.date | date: "%d-%b-%Y" }})
 
-# Epistemology
+# Epistemological Trilogy
 
 **[{{ epistemic.title }}]({{ epistemic.url }}){:target="_blank"}** ({{ epistemic.date | date: "%d-%b-%Y" }})
 
@@ -49,7 +49,7 @@ updated: {{ page.last_modified_at| date: "%d-%b-%Y" }}
 - [{{ full_info.title }}]({{ full_info.url }}){:target="_blank"} ({{ full_info.date | date: "%d-%b-%Y" }})
 - [{{ shadow_price.title }}]({{ shadow_price.url }}){:target="_blank"} ({{ shadow_price.date | date: "%d-%b-%Y" }})
 
-# Existential
+# Existential Trilogy
 
 **[{{ existential.title }}]({{ existential.url }}){:target="_blank"}** ({{ existential.date | date: "%d-%b-%Y" }})
 
