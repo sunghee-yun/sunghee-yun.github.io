@@ -36,6 +36,7 @@ toc_sticky: true
 	</div>
 </div>
 
+{% comment %}<!-- podcast audio players 3 to 12 hidden on 2026-12-04: remove this line and the endcomment line below to bring them back -->
 <div class="img-container-justified">
 	<div style="width: 49%; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: 20px 0;">
 		<div style="background-color: #2c3e50; color: white; padding: 10px 15px; font-size: 14px;">
@@ -170,6 +171,7 @@ toc_sticky: true
 		</div>
 	</div>
 </div>
+{% endcomment %}
 
 ## Books
 
