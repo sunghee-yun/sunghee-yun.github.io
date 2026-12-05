@@ -1,4 +1,12 @@
 (function () {
+  // Collapsible table of contents, kept in step with the page.
+  //
+  // Every TOC item that has sub-items gets an arrow. The matching heading on
+  // the page gets the same arrow, and everything under that heading (up to
+  // the next heading of the same or a higher level) folds with it. Opening or
+  // closing either arrow opens or closes both. Following a link to something
+  // inside a closed section opens that section first.
+
   // Inject the CSS once
   var style = document.createElement('style');
   style.textContent = [
@@ -31,12 +39,45 @@
     '.toc-arrow:hover {',
     '  opacity: 1 !important;',
     '}',
+    '.toc-arrow.sec-arrow {',
+    '  font-size: 0.55em;',
+    '  padding-left: 8px;',
+    '  vertical-align: middle;',
+    '}',
+    '.sec-body.sec-closed {',
+    '  display: none;',
+    '}',
   ].join('\n');
   document.head.appendChild(style);
+
+  function headingLevel(el) {
+    var m = /^H([1-6])$/.exec(el.tagName);
+    return m ? +m[1] : 0;
+  }
+
+  // Move everything after the heading, up to the next heading of the same or
+  // a higher level, into one wrapper that can be hidden.
+  function wrapSection(h) {
+    var level = headingLevel(h);
+    var body = document.createElement('div');
+    body.className = 'sec-body';
+    var n = h.nextSibling;
+    while (n) {
+      var lv = n.nodeType === 1 ? headingLevel(n) : 0;
+      if (lv && lv <= level) break;
+      var next = n.nextSibling;
+      body.appendChild(n);
+      n = next;
+    }
+    h.parentNode.insertBefore(body, h.nextSibling);
+    return body;
+  }
 
   function initTocCollapse() {
     var tocMenu = document.querySelector('.toc__menu');
     if (!tocMenu) return;
+
+    var sections = {};   // heading id -> {open, set(open)}
 
     tocMenu.querySelectorAll('li').forEach(function (li) {
       // find direct child <ul>
@@ -52,42 +93,81 @@
       // mark the ul for animation
       childUl.classList.add('toc-collapsible');
 
-      // add the arrow ▶
+      // add the arrow ▶ in the TOC
       var arrow = document.createElement('span');
       arrow.className = 'toc-arrow';
       arrow.textContent = '▶';
       link.appendChild(arrow);
+      var arrows = [arrow];
 
-      li.dataset.tocOpen = 'false';
-
-      function toggle(e) {
-        e.preventDefault();
-        e.stopPropagation();
-        var open = li.dataset.tocOpen === 'true';
-        childUl.classList.toggle('toc-open', !open);
-        arrow.classList.toggle('toc-arrow-open', !open);
-        li.dataset.tocOpen = open ? 'false' : 'true';
+      // the same arrow on the page heading, and its section to fold
+      var id = decodeURIComponent((link.getAttribute('href') || '').replace(/^#/, ''));
+      var heading = id && document.getElementById(id);
+      var body = null;
+      if (heading && headingLevel(heading)) {
+        body = wrapSection(heading);
+        var pageArrow = document.createElement('span');
+        pageArrow.className = 'toc-arrow sec-arrow';
+        pageArrow.textContent = '▶';
+        pageArrow.title = 'Show or hide';
+        var anchor = heading.querySelector('.header-link');
+        heading.insertBefore(pageArrow, anchor);
+        arrows.push(pageArrow);
       }
 
-      arrow.addEventListener('click', toggle);
+      var sec = { open: false, heading: heading, body: body };
+      sec.set = function (open) {
+        sec.open = open;
+        li.dataset.tocOpen = open ? 'true' : 'false';
+        childUl.classList.toggle('toc-open', open);
+        arrows.forEach(function (a) { a.classList.toggle('toc-arrow-open', open); });
+        if (body) body.classList.toggle('sec-closed', !open);
+      };
+      if (id) sections[id] = sec;
+
+      arrows.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          sec.set(!sec.open);
+        });
+      });
+
+      sec.set(false);
     });
 
-    // Auto-expand the top-level items (h1-level) so the page
-    // isn't totally empty on load — only the deep nesting is collapsed
-    var topLevelOpen = tocMenu.querySelectorAll(':scope > li[data-toc-open]');
-    topLevelOpen.forEach(function (li) {
-      var arrow = li.querySelector('.toc-arrow');
-      if (arrow) arrow.click();
+    // Open every closed section that holds the target, and the target's own
+    // section when it is one, so a jump never lands on hidden content.
+    function reveal(id) {
+      var target = id && document.getElementById(id);
+      if (!target) return;
+      if (sections[id]) sections[id].set(true);
+      Object.keys(sections).forEach(function (key) {
+        var s = sections[key];
+        if (s.body && s.body.contains(target)) s.set(true);
+      });
+    }
+
+    // Runs before the theme's smooth scroll, so the target is visible first.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (!a || e.target.classList.contains('toc-arrow')) return;
+      reveal(decodeURIComponent(a.getAttribute('href').slice(1)));
+    }, true);
+    window.addEventListener('hashchange', function () {
+      reveal(decodeURIComponent(location.hash.slice(1)));
     });
 
-	// Also expand the latest years under Seminars
-    ['#sem-2027', '#sem-2026'].forEach(function (href) {
-      var link = tocMenu.querySelector('a[href="' + href + '"]');
-      if (link) {
-        var li = link.closest('li[data-toc-open]');
-        if (li) { var a = li.querySelector('.toc-arrow'); if (a) a.click(); }
-      }
-    });
+    // Everything starts closed (Sunghee, 2026-12-04): the seminars section
+    // shows only its heading until opened, here or in the table of contents.
+
+    // Arrived with an address like /#sem-2024-jun: open it and go there.
+    if (location.hash) {
+      var id = decodeURIComponent(location.hash.slice(1));
+      reveal(id);
+      var t = document.getElementById(id);
+      if (t) t.scrollIntoView();
+    }
   }
 
   if (document.readyState === 'loading') {
