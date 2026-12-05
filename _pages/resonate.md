@@ -175,46 +175,46 @@ toc_sticky: true
 
 ## Books
 
-- Problem-Solving Through Problems - by Loren C. Larson ([PDF](https://sungheeyun-seminars-01.github.io/resource/books/math/Loren C. Larson - Problem-Solving Through Problems - 339 pages.pdf){:target="_blank"})
+- Problem-Solving Through Problems - by Loren C. Larson ([PDF](https://sungheeyun-seminars-01.github.io/resource/books/math/Loren C. Larson - Problem-Solving Through Problems - 339 pages.pdf))
 &ndash; first encountered in 1991 when I joined Mathematics Olympiad (MO) Club in the second semester of the first year of Seoul Science High School;
 one of multiple moments for me to cross the bridge toward the Cognitive Leap,
-which is mentioned in [here](/contributions/my-entrepreneurial-journey/#cognitive-leap){:target="_blank"} and [here](http://localhost:4000/contributions/my-entrepreneurial-journey/en#cognitive-leap){:target="_blank"}!
-- [Fundamentals of Physics - by David Halliday, Robert Resnick, and Jearl Walker](https://en.wikipedia.org/wiki/Fundamentals_of_Physics){:target="_blank"}
+which is mentioned in [here](/contributions/my-entrepreneurial-journey/#cognitive-leap) and [here](http://localhost:4000/contributions/my-entrepreneurial-journey/en#cognitive-leap)!
+- [Fundamentals of Physics - by David Halliday, Robert Resnick, and Jearl Walker](https://en.wikipedia.org/wiki/Fundamentals_of_Physics)
 &ndash; first read in 1992 when I worked through every single problem in the book; I mean every single problem including all the exercise problems and small quiz problems on each page
 &ndash; revisited in 1994
-- [Convex Optimization - by Stephen Boyd and Lieven Vandenberghe](https://stanford.edu/~boyd/cvxbook/){:target="_blank"} ([PDF](https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf){:target="_blank"})
+- [Convex Optimization - by Stephen Boyd and Lieven Vandenberghe](https://stanford.edu/~boyd/cvxbook/) ([PDF](https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf))
 &ndash; first encountered what were destined to be in the book in 1999
-- [Ludwig Wittgenstein: The Duty of Genius](https://www.google.com/search?sca_esv=035b65082be3e816&rlz=1C5MACD_enUS1124US1124&sxsrf=AE3TifPH95DsRX0tp3_nPkxhqSpItMm6cw:1755973452417&q=ludwig+wittgenstein+the+duty+of+genius+ray+monk&si=AMgyJEtULK0SKwwDiAHLrI671RJyxXmlVtN5N4wWiYQeP_AdFZTeHxxUOdb4AmiCnKsgoGDQGLyhHeQ_lQfua8bblU_XxusFVaNUqOKoSLFQGxtoTqv1qLgZEeFhXUKZcnMLqAJzScf33p8ZS0DoAPP-xJ1ktAYi-w%3D%3D&sa=X&ved=2ahUKEwii8PbuxqGPAxV748kDHVt4ODsQyNoBKAB6BAgvEAA&ictx=1&biw=1283&bih=928&dpr=1){:target="_blank"}
+- [Ludwig Wittgenstein: The Duty of Genius](https://www.google.com/search?sca_esv=035b65082be3e816&rlz=1C5MACD_enUS1124US1124&sxsrf=AE3TifPH95DsRX0tp3_nPkxhqSpItMm6cw:1755973452417&q=ludwig+wittgenstein+the+duty+of+genius+ray+monk&si=AMgyJEtULK0SKwwDiAHLrI671RJyxXmlVtN5N4wWiYQeP_AdFZTeHxxUOdb4AmiCnKsgoGDQGLyhHeQ_lQfua8bblU_XxusFVaNUqOKoSLFQGxtoTqv1qLgZEeFhXUKZcnMLqAJzScf33p8ZS0DoAPP-xJ1ktAYi-w%3D%3D&sa=X&ved=2ahUKEwii8PbuxqGPAxV748kDHVt4ODsQyNoBKAB6BAgvEAA&ictx=1&biw=1283&bih=928&dpr=1)
 &ndash; first read in ~ 2002
-- [The Elegant Universe - by Brian Greene](https://en.wikipedia.org/wiki/The_Elegant_Universe){:target="_blank"}
+- [The Elegant Universe - by Brian Greene](https://en.wikipedia.org/wiki/The_Elegant_Universe)
 &ndash; first read in 2004; I vividly remember I opened this book one evening and couldn't put it down until I'd finished it five hours later!
-- [A Brief History of Time - by Stephen Hawking](https://en.wikipedia.org/wiki/A_Brief_History_of_Time){:target="_blank"}
+- [A Brief History of Time - by Stephen Hawking](https://en.wikipedia.org/wiki/A_Brief_History_of_Time)
 &ndash; first read in 2010
-- [The Language of God: A Scientist Presents Evidence for Belief - by Francis Collins](https://en.wikipedia.org/wiki/The_Language_of_God){:target="_blank"}
+- [The Language of God: A Scientist Presents Evidence for Belief - by Francis Collins](https://en.wikipedia.org/wiki/The_Language_of_God)
 &ndash; first read in ~ 2010
-- [Justice: What's the Right Thing to Do? - by Michael J. Sandel](https://en.wikipedia.org/wiki/Justice:_What%27s_the_Right_Thing_to_Do%3F){:target="_blank"}
+- [Justice: What's the Right Thing to Do? - by Michael J. Sandel](https://en.wikipedia.org/wiki/Justice:_What%27s_the_Right_Thing_to_Do%3F)
 &ndash; first read in 2011
-- [The Power of Now: A Guide to Spiritual Enlightenment - Eckhart Tolle](https://en.wikipedia.org/wiki/The_Power_of_Now){:target="_blank"}
+- [The Power of Now: A Guide to Spiritual Enlightenment - Eckhart Tolle](https://en.wikipedia.org/wiki/The_Power_of_Now)
 &ndash; first read between 2010 and 2015
-- [Practicing Mindfulness: An Introduction to Meditation (The Great Courses: Better Living) — by Mark W. Muesse](https://www.thegreatcoursesplus.com/practicing-mindfulness-an-introduction-to-meditation){:target="_blank"}
+- [Practicing Mindfulness: An Introduction to Meditation (The Great Courses: Better Living) — by Mark W. Muesse](https://www.thegreatcoursesplus.com/practicing-mindfulness-an-introduction-to-meditation)
 &ndash; first read in ~ 2015
-- [The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses - by Eric Ries](https://en.wikipedia.org/wiki/The_Lean_Startup){:target="_blank"}
+- [The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses - by Eric Ries](https://en.wikipedia.org/wiki/The_Lean_Startup)
 &ndash; first read in ~ 2015
-- [Zero to One: Notes on Startups, or How to Build the Future - by Peter Thiel](https://en.wikipedia.org/wiki/Zero_to_One){:target="_blank"}
+- [Zero to One: Notes on Startups, or How to Build the Future - by Peter Thiel](https://en.wikipedia.org/wiki/Zero_to_One)
 &ndash; first read in ~ 2015
-- [Sapiens: A Brief History of Humankind - by Yuval Noah Harari](https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind){:target="_blank"}
+- [Sapiens: A Brief History of Humankind - by Yuval Noah Harari](https://en.wikipedia.org/wiki/Sapiens:_A_Brief_History_of_Humankind)
 &ndash; first read in 2015
-- [The Signal and the Noise: Why So Many Predictions Fail - but Some Don't - by Nate Silver](https://en.wikipedia.org/wiki/The_Signal_and_the_Noise){:target="_blank"}
+- [The Signal and the Noise: Why So Many Predictions Fail - but Some Don't - by Nate Silver](https://en.wikipedia.org/wiki/The_Signal_and_the_Noise)
 &ndash; first read in ~ 2016
-- <span id="thinking-fast-and-slow"></span>[Thinking, Fast and Slow - by Daniel Kahneman](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow){:target="_blank"}
+- <span id="thinking-fast-and-slow"></span>[Thinking, Fast and Slow - by Daniel Kahneman](https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow)
 &ndash; first read in 2016
-- {: #chip-war} [Chip War: The Quest to Dominate the World's Most Critical Technology - by Chris Miller](https://en.wikipedia.org/wiki/Chip_War){:target="_blank"}
+- {: #chip-war} [Chip War: The Quest to Dominate the World's Most Critical Technology - by Chris Miller](https://en.wikipedia.org/wiki/Chip_War)
 &ndash; first read in 2024
-- [Four Wise Men - The Lives and Teachings of Confucius, the Buddha, Jesus, and Muhammad - by Mark William Muesse](https://www.google.com/books/edition/Four_Wise_Men/70Q0vgAACAAJ?hl=en){:target="_blank"}
+- [Four Wise Men - The Lives and Teachings of Confucius, the Buddha, Jesus, and Muhammad - by Mark William Muesse](https://www.google.com/books/edition/Four_Wise_Men/70Q0vgAACAAJ?hl=en)
 &ndash; first read in 2024
-- [Civil Liberties and the Bill of Rights (The Great Courses: Modern History) - by John E. Finn](https://www.thegreatcoursesplus.com/civil-liberties-and-the-bill-of-rights){:target="_blank"}
+- [Civil Liberties and the Bill of Rights (The Great Courses: Modern History) - by John E. Finn](https://www.thegreatcoursesplus.com/civil-liberties-and-the-bill-of-rights)
 &ndash; first read in 2024
-- [Quest for Meaning: Values, Ethics, and the Modern Experience (The Great Courses: Modern Philosophy) - by Robert H. Kane](https://www.thegreatcoursesplus.com/quest-for-meaning-values-ethics-and-the-modern-experience){:target="_blank"}
+- [Quest for Meaning: Values, Ethics, and the Modern Experience (The Great Courses: Modern Philosophy) - by Robert H. Kane](https://www.thegreatcoursesplus.com/quest-for-meaning-values-ethics-and-the-modern-experience)
 &ndash; first read in 2025
 
 ## Artists

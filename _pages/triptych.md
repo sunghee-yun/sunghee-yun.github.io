@@ -35,24 +35,24 @@ updated: {{ page.last_modified_at| date: "%d-%b-%Y" }}
 
 # Inevitabilities Trilogy
 
-**[{{ inevitabilities_trilogy.title }}]({{ inevitabilities_trilogy.url }}){:target="_blank"}** ({{ inevitabilities_trilogy.date | date: "%d-%b-%Y" }})
+**[{{ inevitabilities_trilogy.title }}]({{ inevitabilities_trilogy.url }})** ({{ inevitabilities_trilogy.date | date: "%d-%b-%Y" }})
 
-- [{{ arbitrariness.title }}]({{ arbitrariness.url }}){:target="_blank"} ({{ arbitrariness.date | date: "%d-%b-%Y" }})
-- [{{ inevitabilities.title }}]({{ inevitabilities.url }}){:target="_blank"} ({{ inevitabilities.date | date: "%d-%b-%Y" }})
-- [{{ shadow_prices.title }}]({{ shadow_prices.url }}){:target="_blank"} ({{ shadow_prices.date | date: "%d-%b-%Y" }})
+- [{{ arbitrariness.title }}]({{ arbitrariness.url }}) ({{ arbitrariness.date | date: "%d-%b-%Y" }})
+- [{{ inevitabilities.title }}]({{ inevitabilities.url }}) ({{ inevitabilities.date | date: "%d-%b-%Y" }})
+- [{{ shadow_prices.title }}]({{ shadow_prices.url }}) ({{ shadow_prices.date | date: "%d-%b-%Y" }})
 
 # Epistemological Trilogy
 
-**[{{ epistemic.title }}]({{ epistemic.url }}){:target="_blank"}** ({{ epistemic.date | date: "%d-%b-%Y" }})
+**[{{ epistemic.title }}]({{ epistemic.url }})** ({{ epistemic.date | date: "%d-%b-%Y" }})
 
-- [{{ partial_info.title }}]({{ partial_info.url }}){:target="_blank"} ({{ partial_info.date | date: "%d-%b-%Y" }})
-- [{{ full_info.title }}]({{ full_info.url }}){:target="_blank"} ({{ full_info.date | date: "%d-%b-%Y" }})
-- [{{ shadow_price.title }}]({{ shadow_price.url }}){:target="_blank"} ({{ shadow_price.date | date: "%d-%b-%Y" }})
+- [{{ partial_info.title }}]({{ partial_info.url }}) ({{ partial_info.date | date: "%d-%b-%Y" }})
+- [{{ full_info.title }}]({{ full_info.url }}) ({{ full_info.date | date: "%d-%b-%Y" }})
+- [{{ shadow_price.title }}]({{ shadow_price.url }}) ({{ shadow_price.date | date: "%d-%b-%Y" }})
 
 # Existential Trilogy
 
-**[{{ existential.title }}]({{ existential.url }}){:target="_blank"}** ({{ existential.date | date: "%d-%b-%Y" }})
+**[{{ existential.title }}]({{ existential.url }})** ({{ existential.date | date: "%d-%b-%Y" }})
 
-- [{{ why_do_we_live.title }}]({{ why_do_we_live.url }}){:target="_blank"} ({{ why_do_we_live.date | date: "%d-%b-%Y" }})
-- [{{ coming_back.title }}]({{ coming_back.url }}){:target="_blank"} ({{ coming_back.date | date: "%d-%b-%Y" }})
-- [{{ ubi.title }}]({{ ubi.url }}){:target="_blank"} ({{ ubi.date | date: "%d-%b-%Y" }})
+- [{{ why_do_we_live.title }}]({{ why_do_we_live.url }}) ({{ why_do_we_live.date | date: "%d-%b-%Y" }})
+- [{{ coming_back.title }}]({{ coming_back.url }}) ({{ coming_back.date | date: "%d-%b-%Y" }})
+- [{{ ubi.title }}]({{ ubi.url }}) ({{ ubi.date | date: "%d-%b-%Y" }})
