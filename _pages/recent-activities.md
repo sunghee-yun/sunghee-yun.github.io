@@ -269,9 +269,9 @@ What drives me is connecting the dots between seemingly disparate fields. My bac
 &nbsp;
 -->
 	<!--img style="max-width: 45%;" src="/resource/seminars/2025_0122 PST - K-PAI - The AI Knight Rises/photos/KakaoTalk_Photo_2025-01-26-02-01-00 006.jpeg"-->
-	<img style="max-width: 49%;" src="https://sungheeyun-photos-01.github.io/resource/seminars/2025_0122 PST - K-PAI - The AI Knight Rises/photos/KakaoTalk_Photo_2025-01-26-02-01-00 006-50-reduced.jpeg">
+	<img style="max-width: 49%;" src="https://sungheeyun-photos-01.github.io/resource/seminars/2025_0122 PST - K-PAI - The AI Knight Rises/KakaoTalk_Photo_2025-01-26-02-01-00 006-50-reduced.jpeg">
 	<!--img style="max-width: 45%;" src="/resource/seminars/2025_0122 PST - K-PAI - The AI Knight Rises/photos/KakaoTalk_Photo_2025-01-26-02-07-33 011.jpeg"-->
-	<img style="max-width: 49%;" src="https://sungheeyun-photos-01.github.io/resource/seminars/2025_0122 PST - K-PAI - The AI Knight Rises/photos/KakaoTalk_Photo_2025-01-26-02-07-33 011-50-reduced.jpeg">
+	<img style="max-width: 49%;" src="https://sungheeyun-photos-01.github.io/resource/seminars/2025_0122 PST - K-PAI - The AI Knight Rises/KakaoTalk_Photo_2025-01-26-02-07-33 011-50-reduced.jpeg">
 <!--
 &nbsp;
 -->
@@ -533,9 +533,9 @@ exploring the future of agentic AI systems and their applications across industr
 
 <div class="img-container-justified">
 	<!--img style="max-width: 45.11%;" src="/resource/seminars/2025_1024 KST - KUBS:CDTB - The Economics of Intelligence - How AI is Reshaping Business Models, Markets, and Competitive Advantage/photos/Screenshot 2025-10-27 at 2.31.37 AM.png"-->
-	<img style="max-width: 49.12%;" src="https://sungheeyun-photos-01.github.io/resource/seminars/2025_1024 KST - KUBS:CDTB - The Economics of Intelligence - How AI is Reshaping Business Models, Markets, and Competitive Advantage/photos/Screenshot 2025-10-27 at 2.31.37 AM.png">
+	<img style="max-width: 49.12%;" src="https://sungheeyun-photos-01.github.io/resource/seminars/2025_1024 KST - KUBS:CDTB - The Economics of Intelligence - How AI is Reshaping Business Models, Markets, and Competitive Advantage/photos/Screenshot 2025-10-27 at 2.31.37 AM-50-reduced.png">
 	<!--img style="max-width: 44.89%;" src="/resource/seminars/2025_1024 KST - KUBS:CDTB - The Economics of Intelligence - How AI is Reshaping Business Models, Markets, and Competitive Advantage/photos/Screenshot 2025-10-27 at 2.32.02 AM.png"-->
-	<img style="max-width: 48.88%;" src="https://sungheeyun-photos-01.github.io/resource/seminars/2025_1024 KST - KUBS:CDTB - The Economics of Intelligence - How AI is Reshaping Business Models, Markets, and Competitive Advantage/photos/Screenshot 2025-10-27 at 2.32.02 AM.png">
+	<img style="max-width: 48.88%;" src="https://sungheeyun-photos-01.github.io/resource/seminars/2025_1024 KST - KUBS:CDTB - The Economics of Intelligence - How AI is Reshaping Business Models, Markets, and Competitive Advantage/photos/Screenshot 2025-10-27 at 2.32.02 AM-50-reduced.png">
 </div>
 
 <!--

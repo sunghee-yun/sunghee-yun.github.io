@@ -18,7 +18,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Quest for Meaning: Values, Ethics, and the Modern Experience (The Great Courses: Modern Philosophy)
 	&mdash; Robert H. Kane
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B00DHHX8FW?source_code=ASSORAP0511160006&share_location=player_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/B00DHHX8FW">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico">
 	</a>{% endcomment %}
 
@@ -27,56 +27,56 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Remembrance of Things Past - Swann's Way
 	&mdash; Marcel Proust
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002V9ZH3S?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002V9ZH3S">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Heidegger in 90 Minutes
 	&mdash; Paul Strathern
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002V8KYZK?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002V8KYZK">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	To Have or to Be?
 	&mdash; Erich Fromm
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B08966H5GK?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B08966H5GK">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Art of Being
 	&mdash; Erich Fromm
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002V8N9SO?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002V8N9SO">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Poetry of Robert Frost
 	&mdash; Robert Frost
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B09WBVDBQM?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B09WBVDBQM">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Microbiology for Dummies
 	&mdash; Jennifer C. Stearns PhD, Michael G. Surette PhD, Julienne C. Kaiser PhD
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/1515948862?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/1515948862">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	DNA Demystified - Unravelling the Double Helix
 	&mdash; Alan McHughen
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/1696601274?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/1696601274">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Tyranny of Merit - What's Become of the Common Good?
 	&mdash; Michael J. Sandel
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/1250770025?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/1250770025">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
@@ -89,7 +89,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Anna Karenina
 	&mdash; Leo Tolstoy
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/Anna-Karenina-Audiobook/B002V8HN40?source_code=ASSORAP0511160006&share_location=library_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/Anna-Karenina-Audiobook/B002V8HN40">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
@@ -124,14 +124,14 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Practicing Mindfulness: An Introduction to Meditation (The Great Courses: Better Living)
 	&mdash; Mark W. Muesse
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B00DDVQQLA?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B00DDVQQLA">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Power of Now - A Guide to Spiritual Enlightenment
 	&mdash; Eckhart Tolle
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002V0PN36?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002V0PN36">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
 	{% comment %}<a href="https://a.co/gf12DBI">
@@ -141,34 +141,34 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Quiet - The Power of Introverts in a World That Can't Stop Talking
 	&mdash; Susan Cain
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B006TIKUN4?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B006TIKUN4">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Justice
 	&mdash; Michael J. Sandel
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002V1OC6Y?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002V1OC6Y">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B002Q7H7L0&id=dywikatc3fbwfa5yogpbmuhl54&reshareId=M4A3YEQ783WTN73EST1J&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B002Q7H7L0">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Thinking, Fast and Slow
 	&mdash; Daniel Kahneman
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B005TKKCWC?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B005TKKCWC">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Never Split the Difference - Negotiating as if Your Life Depended on It
 	&mdash; Chris Voss
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B01CF5O89G?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B01CF5O89G">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B014DUR7L2&id=wivai7g545d47px3cfown2ulfe&reshareId=WA1A09Z6FWAKPVDFXBJC&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B014DUR7L2">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -176,10 +176,10 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Get Out of Your Mind & Into Your Life - The New Acceptance & Commitment Therapy
 	&mdash; Spencer Smith, Steven C. Hayes
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B0054M063A&id=yglapxjehfd7fa5ibjsrrzxcua&ref_=r_sa_glf_b_0_hdrw_ss_AAAUAAA&reshareId=795715ECXE86EM5WRMZ5&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B0054M063A">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B006H79I7G?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B006H79I7G">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -208,7 +208,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Chip War - The Quest to Dominate the World's Most Critical Technology
 	&mdash; Chris Miller
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B09TX11LQB?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B09TX11LQB">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
 	{% comment %}<a href="https://a.co/bTcP8qN">
@@ -235,10 +235,10 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	A New Earth - Awakening Your Life's Purpose
 	&mdash; Eckhart Tolle
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B000PC0S5K&id=zy7nild23vgalk3cubu4llwdsy&ref_=r_sa_glf_b_0_hdrw_ss_AAAUAAA&reshareId=WRYACCV9NCB99V4ZBHB2&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B000PC0S5K">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002V0RAUU?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002V0RAUU">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -246,7 +246,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Meditations
 	&mdash; Marcus Aurelius
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B004IBRMZS?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B004IBRMZS">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -254,7 +254,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Civil Liberties and the Bill of Rights (The Great Courses: Modern History)
 	&mdash; John E. Finn
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B00DG65ZNC?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B00DG65ZNC">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -262,7 +262,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	The Signal and the Noise - Why So Many Predictions Fail - but Some Don't
 	&mdash; Nate Silver
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B009DQN090?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B009DQN090">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -272,10 +272,10 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
     HarperOne,
     1952
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002V1NHU6?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002V1NHU6">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B002BD2UR0&id=gxr5x77kebaanl3tg2b6zqwkoy&ref_=r_sa_glf_b_0_hdrw_ss_AAAUAAA&reshareId=12N9EFHQ96TJTKSDB1HN&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B002BD2UR0">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
 	{% comment %}<a href="https://sungheeyun-photos-01.github.io/resource/sungheeyun.github.io/my book collections/KakaoTalk_Photo_2024-08-16-01-10-59 018-50-reduced.jpeg">
@@ -285,14 +285,14 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	The Lean Startup - How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses
 	&mdash; Eric Ries
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B005LXV0HI?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B005LXV0HI">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Zero to One - Notes on Startups, or How to Build the Future
 	&mdash; Peter Thiel, Blake Masters
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B00M27LBU2?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B00M27LBU2">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
@@ -316,28 +316,28 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Survival of the Friendliest - Understanding Our Origins and Rediscovering Our Common Humanity
 	&mdash; Brian Hare, Vanessa Woods
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/0593209826?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/0593209826">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Behind Every Good Decision - How Anyone Can Use Business Analytics to Turn Data into Profitable Insight
 	&mdash; Piyanka Jain, Puneet Sharma
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/Behind-Every-Good-Decision-Audiobook/B00P898BRC?source_code=ASSORAP0511160006&share_location=library_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/Behind-Every-Good-Decision-Audiobook/B00P898BRC">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	How Google Works
 	&mdash; Eric Schmidt, Jonathan Rosenberg
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B00HUU13Y0&id=tlkeg52hojhoxclybaiwz7vcui&reshareId=S7CENXF44QMX5ZX2C35E&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B00HUU13Y0">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Master Algorithm - How the Quest for the Ultimate Learning Machine Will Remake Our World
 	&mdash; Pedro Domingos
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B014X1DS8W?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B014X1DS8W">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -345,7 +345,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Emotional Intelligence 2.0
 	&mdash; Travis Bradberry, Jean Greaves
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B003HU6KLI?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B003HU6KLI">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -353,7 +353,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Middle School Matters -- The 10 Key Skills Kids Need to Thrive in Middle School and Beyond - and How Parents Can Help
 	&mdash; Phyllis L. Fagell
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/1549113399?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/1549113399">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -361,7 +361,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	What I Wish Every Job Candidate Knew - 15 Minutes to a Better Interview
 	&mdash; Russell Tuckerton
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B01GP0MERU?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B01GP0MERU">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -369,7 +369,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	23 Anti-Procrastination Habits - How to Stop Being Lazy and Get Results in Your Life
 	&mdash; S. J. Scott
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B00HYGESSI?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B00HYGESSI">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -377,17 +377,17 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	The Checklist Manifesto - How to Get Things Right
 	&mdash; Atul Gawande
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B0030ZYDD2?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B0030ZYDD2">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Measure What Matters - How Google, Bono, and the Gates Foundation Rock the World with OKRs
 	&mdash; John Doerr &amp; Larry Page - foreword
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B078FZ9SYB&id=43wwluq37bgfxg3luaghyy5up4&reshareId=GV2XK6CTJR8V7XC80NVN&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B078FZ9SYB">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B07BMHFBCM?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B07BMHFBCM">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
@@ -400,21 +400,21 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Schopenhauer - A Very Short Introduction
 	&mdash; Christopher Janaway
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/1666113840?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/1666113840">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Republic
 	&mdash; Plato
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002UZHXF8?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002UZHXF8">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	AI Ethics (MIT Press Essential Knowledge Series)
 	&mdash; Mark Coeckelbergh
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/1469078236?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/1469078236">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
@@ -426,17 +426,17 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	The Fabric of the Cosmos: Space, Time, and the Texture of Reality
 	&mdash; Brian Greene
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/The-Fabric-of-the-Cosmos-Audiobook/B002V1K1IM?source_code=ASSORAP0511160006&share_location=library_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/The-Fabric-of-the-Cosmos-Audiobook/B002V1K1IM">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B000XUDGV2&id=y4uaosvrfnfk7i5gdnpfht3aoa&reshareId=R4TF7ERKRX8C7VERDGZN&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B000XUDGV2">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Critique of Practical Reason
 	&mdash; Immanuel Kant
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B0076CLT7I?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B0076CLT7I">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
@@ -444,14 +444,14 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	&mdash;
 	Immanuel Kant &amp; J. M. D. Meiklejohn
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B08R5KYH4G&id=yp22t53zffd6nfhg3jzow5zq2i&reshareId=PBF8EFXS7MBCQJ9QT551&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B08R5KYH4G">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Fundamental Principles of the Metaphysics of Morals
 	&mdash; Immanuel Kant
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B004XNIBYW?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B004XNIBYW">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
@@ -464,7 +464,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	More Than Words Can Say (A Patchwork Family Novel, Book 2)
 	&mdash; Karen Witemeyer
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/1980033978?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/1980033978">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
@@ -477,14 +477,14 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	Homo Deus - A Brief History of Tomorrow
 	&mdash; Yuval Noah Harari
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/Homo-Deus-Audiobook/B01N4DCBK6?source_code=ASSORAP0511160006&share_location=library_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/Homo-Deus-Audiobook/B01N4DCBK6">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Black Swan, Second Edition
 	&mdash; Nassim Nicholas Taleb
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B07KRNNLFF?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B07KRNNLFF">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
@@ -497,7 +497,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	The Trojan War - A New History
 	&mdash; Barry Strauss
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B079G2MMXD?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B079G2MMXD">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 
@@ -505,7 +505,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	The Odyssey of Homer (The Great Courses: Western Literature)
 	&mdash; Elizabeth Vandiver
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B00DE2CLXU?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B00DE2CLXU">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
@@ -562,28 +562,28 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	&mdash;
 	Christine M. Korsgaard, Mary Gregor, Jens Timmermann, Christine M. Korsgaard
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B0087GZHYI&id=tcjri7udsnb5pjd3gcd37egq7a&reshareId=NAG01KKK0AR50R6V8K8B&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B0087GZHYI">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	The Great Questions of Philosophy and Physics
 	&mdash; Steven Gimbel (The Great Courses)
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/The-Great-Questions-of-Philosophy-and-Physics-Audiobook/1629978825?source_code=ASSORAP0511160006&share_location=library_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/The-Great-Questions-of-Philosophy-and-Physics-Audiobook/1629978825">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	On Liberty
 	&mdash; John Stuart Mill
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/On-Liberty-Audiobook/1982776757?source_code=ASSORAP0511160006&share_location=library_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/On-Liberty-Audiobook/1982776757">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Great Minds of the Western Intellectual Tradition, 3rd Edition
 	&mdash; The Great Courses, Alan Charles Kors, Darren Staloff, Dennis Dalton, Douglas Kellner
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/Great-Minds-of-the-Western-Intellectual-Tradition-3rd-Edition-Audiobook/B00DMDG6WS?source_code=ASSORAP0511160006&share_location=library_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/Great-Minds-of-the-Western-Intellectual-Tradition-3rd-Edition-Audiobook/B00DMDG6WS">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
@@ -591,7 +591,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	&mdash;
 	Michael J. Sandel
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B00633PFQC&id=rz2tdy2ntnf3dh6yairqi56nem&reshareId=K2W5BEGN6Y88GNTCPSBA&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B00633PFQC">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
@@ -605,7 +605,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	&mdash;
 	Stephen Hawking, Leonard Mlodinow
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B000SEIKIW&id=guvt6l2735dpfovm6eqktmppoa&reshareId=47R6HAR84SRKKFKZ1DPS&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B000SEIKIW">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
@@ -916,7 +916,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	The Connection Algorithm: Take Risks, Defy the Status Quo, and Live Your Passions
 	&mdash; Jesse Tevelow
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/The-Connection-Algorithm-Take-Risks-Defy-the-Status-Quo-and-Live-Your-Passions-Audiobook/B013RS2TNW?source_code=ASSORAP0511160006&share_location=library_overflow">
+	{% comment %}<a href="https://www.audible.com/pd/The-Connection-Algorithm-Take-Risks-Defy-the-Status-Quo-and-Live-Your-Passions-Audiobook/B013RS2TNW">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
@@ -1853,7 +1853,7 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	HBR&#39;s 10 Must Reads Ultimate Boxed Set (14 Books)
 	&mdash; Harvard Business Review, Daniel Goleman, Peter F. Drucker, Clayton M. Christensen, Michael E. Porter
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B01M7V84YC&id=vqrohepjvbeipohgrug3yinpla&reshareId=B6BS64DYKYZ7R8XKCFVW&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B01M7V84YC">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
 	{% comment %}<a href="https://sungheeyun-photos-01.github.io/resource/sungheeyun.github.io/my book collections/KakaoTalk_Photo_2024-08-16-01-10-07 001-50-reduced.jpeg">
@@ -1863,17 +1863,17 @@ last_modified_at: Thu Jan  1 22:11:56 PST 2026
 	The Five Dysfunctions of a Team - A Leadership Fable
 	&mdash; Patrick Lencioni
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B002V08E64?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B002V08E64">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 </li>
 <li>
 	Rework
 	&mdash; Jason Fried, David Heinemeier Hansson
 	&nbsp;
-	{% comment %}<a href="https://www.audible.com/pd/B0036FLXLQ?source_code=ASSORAP0511160006&share_location=pdp">
+	{% comment %}<a href="https://www.audible.com/pd/B0036FLXLQ">
 	<img width=16 height=16 src="/resource/favicons/favicon - Audible.com - 48x48.ico"></a>{% endcomment %}
 	&nbsp;
-	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B002MUAJ2A&id=spayxn6vgrblnl5oyghahw62eu&reshareId=34HB5X663R88R70XN0C5&reshareChannel=system">
+	{% comment %}<a href="https://read.amazon.com/kp/kshare?asin=B002MUAJ2A">
 	<img width=16 height=16 src="/resource/favicons/favicon - Amazon.com - 48x48.ico"></a>{% endcomment %}
 </li>
 </ul>
