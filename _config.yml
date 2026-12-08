@@ -55,11 +55,15 @@ include:
 # Plugins (previously gems:)
 plugins:
   - jekyll-paginate
-  - jekyll-sitemap
+  # jekyll-sitemap and jekyll-feed removed on 08-Dec-2026 (private site only):
+  # the private site publishes no list of its pages and no feed.
   - jekyll-gist
-  - jekyll-feed
   - jemoji
   - jekyll-include-cache
+
+# No feed link in the page head (Minimal Mistakes setting)
+atom_feed:
+  hide: true
 
 # Site Author
 author:
