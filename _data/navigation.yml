@@ -1,8 +1,6 @@
 main:
   - title: "misc"
     url: /misc
-  - title: "dashboards"
-    url: /dashboards/
   - title: "about"
     url: /about
 #  - title: "activities"
