@@ -13,3 +13,5 @@ vendor/
 .*.swp
 __pycache__/
 Gemfile.lock
+# Dashboard PDFs: local preview only, never online (sunghee-homepages, 2026-12-07)
+dashboards/**/pdf-archive/
