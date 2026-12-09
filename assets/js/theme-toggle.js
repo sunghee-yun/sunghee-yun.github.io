@@ -82,9 +82,20 @@
       setMode(next);
       apply(next);
     });
-    var before = nav.querySelector('.search__toggle') || nav.querySelector('.greedy-nav__toggle');
-    if (before) nav.insertBefore(b, before); else nav.appendChild(b);
+    // Next to the search button, whose start margin makes room for it (see
+    // .theme-toggle in /resource/styles.css), so the theme's menu fitting
+    // counts its width. Without a search button, put it after the whole menu
+    // (outside the nav) so it still never pushes menu items under the title.
+    var search = nav.querySelector('button.search__toggle');
+    var wrap = nav.closest('.masthead__inner-wrap');
+    if (search) nav.insertBefore(b, search);
+    else if (wrap) wrap.appendChild(b);
+    else nav.appendChild(b);
     updateButton(getMode());
+    // Re-fit the menu once everything has loaded (the theme re-fits on resize).
+    window.addEventListener('load', function () {
+      try { window.dispatchEvent(new Event('resize')); } catch (e) { /* old browser */ }
+    });
   }
 
   apply(getMode());
