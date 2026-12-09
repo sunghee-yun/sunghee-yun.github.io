@@ -92,10 +92,41 @@
     else if (wrap) wrap.appendChild(b);
     else nav.appendChild(b);
     updateButton(getMode());
-    // Re-fit the menu once everything has loaded (the theme re-fits on resize).
+    // Safety net after the theme's own menu fitting, which can still leave a
+    // menu item too many on the live site (items then slide under the title):
+    // while the first item spills out of the menu row, move the last one into
+    // the ≡ menu. Runs after load and after every resize (the theme re-fits on
+    // resize first).
     window.addEventListener('load', function () {
       try { window.dispatchEvent(new Event('resize')); } catch (e) { /* old browser */ }
+      refitMenu();
     });
+    window.addEventListener('resize', function () { setTimeout(refitMenu, 0); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { setTimeout(refitMenu, 0); });
+    // The theme can re-fit the menu again later; check whenever the row changes.
+    var row = nav.querySelector('.visible-links');
+    if (row && window.ResizeObserver) {
+      new ResizeObserver(function () { requestAnimationFrame(refitMenu); }).observe(row);
+    }
+    [300, 1000, 2500].forEach(function (ms) { setTimeout(refitMenu, ms); });
+  }
+
+  function refitMenu() {
+    var nav = document.querySelector('nav.greedy-nav');
+    if (!nav) return;
+    var ul = nav.querySelector('.visible-links');
+    var hidden = nav.querySelector('.hidden-links');
+    var burger = nav.querySelector('.greedy-nav__toggle');
+    if (!ul || !hidden || !burger) return;
+    var moved = 0, guard = 30;
+    while (guard-- && ul.children.length) {
+      var first = ul.children[0].getBoundingClientRect();
+      if (first.left >= ul.getBoundingClientRect().left - 1) break;
+      hidden.insertBefore(ul.children[ul.children.length - 1], hidden.firstChild);
+      burger.classList.remove('hidden');
+      moved++;
+    }
+    if (moved) burger.setAttribute('count', ul.children.length);
   }
 
   apply(getMode());
