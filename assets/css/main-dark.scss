@@ -1,0 +1,66 @@
+---
+# Dark theme for both homepages (sunghee-homepages, 2026-12-08).
+# Loaded by _includes/head/custom.html after /resource/styles.css and switched
+# on and off by /assets/js/theme-toggle.js (auto = follow the system setting).
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/dark";
+@import "minimal-mistakes";
+
+/* ---- Overrides for /resource/styles.css (written for a light page) ---- */
+
+$dk-text: #eaeaea;
+$dk-box: #313843;
+$dk-box-alt: #2a2f39;
+$dk-line: #4a515e;
+
+body,
+.borderless-table,
+.borderless-table tr,
+.borderless-table td { color: $dk-text; }
+
+.callout { background-color: #3b3f7a; }
+.boxed-quote { background-color: $dk-box; border-color: $dk-line; }
+.text-highlight { background-color: $dk-box; border-left-color: #9aa3b0; }
+.foldable-toggle { background-color: $dk-box; }
+.foldable-content { border-color: $dk-line; }
+.tooltip { background-color: $dk-box; border-color: $dk-line; color: $dk-text; }
+.link { stroke: rgba(255, 255, 255, .45); }
+.node { stroke: #252a34; }
+
+th, td { border-color: $dk-line; }
+th { background-color: #2d323c; }
+tr:nth-child(even) { background-color: $dk-box-alt; }
+
+/* theorem labels whose light-page colours are too dark on a dark page */
+.axiom::before, .axiom[data-name]::before { color: #ff7a6e; }
+.formula::before, .formula[data-name]::before { color: #8f97ff; }
+.law::before, .law[data-name]::before { color: #ff6b66; }
+.principle::before, .principle[data-name]::before { color: #ff6b5e; }
+.proof::before { color: #ff6b77; }
+
+/* animated graphs (math genealogy): labels drawn with fill="black" */
+.node-label,
+svg text[fill="black"],
+svg text[fill="#000"] { fill: $dk-text; }
+
+/* ---- Inline colours in index.html and the pages ---- */
+
+font[color="blue"],
+font[color="Blue"],
+font[color="#0000ff"] { color: #7aa7ff; }
+font[color="black"] { color: $dk-text; }
+
+[style*="background-color: #ecf0f1"],
+[style*="background-color:#ecf0f1"],
+[style*="background-color: white"],
+[style*="background-color: #fff"],
+[style*="background: white"],
+[style*="background: #fff"] { background-color: $dk-box !important; color: $dk-text !important; }
+[style*="border: 1px solid #ccc"],
+[style*="border: 1px solid #ddd"] { border-color: $dk-line !important; }
+[style*="color: #222"],
+[style*="color: black"],
+[style*="color: #000"] { color: $dk-text !important; }

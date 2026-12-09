@@ -394,3 +394,22 @@ tr:nth-child(even) {
 	text-align: left;
 	padding: 0 10px 0 0 !important;
 }
+
+/* light / dark / auto button in the top bar (assets/js/theme-toggle.js; sunghee-homepages, 2026-12-08) */
+.theme-toggle {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 auto;
+	margin: 0 0.25rem;
+	padding: 0.4rem;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	cursor: pointer;
+	opacity: 0.8;
+}
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+	opacity: 1;
+}
