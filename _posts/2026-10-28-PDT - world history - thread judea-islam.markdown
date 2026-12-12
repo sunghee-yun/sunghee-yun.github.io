@@ -3,7 +3,7 @@ date: Wed Oct 28 00:09:18 PDT 2026
 last_modified_at: Wed Oct 28 00:09:18 PDT 2026
 permalink: /history/wh/judea-islam
 layout: single
-title: "가닥 4 — 유대 · 이슬람 · 오스만"
+title: "유대 · 이슬람 · 오스만"
 categories:
  - blog
  - history
@@ -23,7 +23,7 @@ posted: {{ page.date| date: "%d-%b-%Y" }}
 updated: {{ page.last_modified_at| date: "%d-%b-%Y" }}
 {: .notice--primary}
 
-[못 인덱스](/history/wh/pegs) · [로그](/history/wh/log) · 사전: [유대](/history/world-history/summary#israel) · [이슬람](/history/world-history/summary#islam)
+가닥 4 · [못 인덱스](/history/wh/pegs) · [로그](/history/wh/log) · 사전: [유대](/history/world-history/summary#israel) · [이슬람](/history/world-history/summary#islam)
 
 상태 표시: ☐ 아직 안 봄 · 📖 읽기만 함 · ✅ 암송하고 교정받음
 

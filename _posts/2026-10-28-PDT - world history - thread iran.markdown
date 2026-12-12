@@ -3,7 +3,7 @@ date: Wed Oct 28 00:06:49 PDT 2026
 last_modified_at: Wed Oct 28 00:06:49 PDT 2026
 permalink: /history/wh/iran
 layout: single
-title: "가닥 1 — 메소포타미아 · 이란"
+title: "메소포타미아 · 이란"
 categories:
  - blog
  - history
@@ -23,7 +23,7 @@ posted: {{ page.date| date: "%d-%b-%Y" }}
 updated: {{ page.last_modified_at| date: "%d-%b-%Y" }}
 {: .notice--primary}
 
-[못 인덱스](/history/wh/pegs) · [로그](/history/wh/log) · 사전: [메소포타미아](/history/world-history/summary#mesopotamia) · [이란](/history/world-history/summary#iran)
+가닥 1 · [못 인덱스](/history/wh/pegs) · [로그](/history/wh/log) · 사전: [메소포타미아](/history/world-history/summary#mesopotamia) · [이란](/history/world-history/summary#iran)
 
 상태 표시: ☐ 아직 안 봄 · 📖 읽기만 함 · ✅ 암송하고 교정받음
 
