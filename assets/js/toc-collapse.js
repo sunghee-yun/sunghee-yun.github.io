@@ -7,6 +7,12 @@
   // closing either arrow opens or closes both. Following a link to something
   // inside a closed section opens that section first.
 
+  // Pages may also opt individual headings into folding without sub-items.
+  var folds = (document.currentScript && document.currentScript.dataset.foldClosed) || '';
+  var closed = new Set(folds.split(/\s+/).filter(Boolean));
+
+  var startOpen = new Set(((document.currentScript && document.currentScript.dataset.foldOpen) || '').split(/\s+/).filter(Boolean));
+
   // Inject the CSS once
   var style = document.createElement('style');
   style.textContent = [
@@ -85,13 +91,16 @@
       for (var i = 0; i < li.children.length; i++) {
         if (li.children[i].tagName === 'UL') { childUl = li.children[i]; break; }
       }
-      if (!childUl) return;
+
 
       var link = li.querySelector('a');
       if (!link) return;
+      var id = decodeURIComponent((link.getAttribute('href') || '').replace(/^#/, ''));
+      var toggleHeading = closed.has(id) || startOpen.has(id);
+      if (!childUl && !toggleHeading) return;
 
       // mark the ul for animation
-      childUl.classList.add('toc-collapsible');
+      if (childUl) childUl.classList.add('toc-collapsible');
 
       // add the arrow ▶ in the TOC
       var arrow = document.createElement('span');
@@ -101,11 +110,17 @@
       var arrows = [arrow];
 
       // the same arrow on the page heading, and its section to fold
-      var id = decodeURIComponent((link.getAttribute('href') || '').replace(/^#/, ''));
       var heading = id && document.getElementById(id);
       var body = null;
       if (heading && headingLevel(heading)) {
         body = wrapSection(heading);
+        if (toggleHeading) {
+          body.id = id + '-content';
+          heading.style.cursor = 'pointer';
+          heading.addEventListener('click', function (e) {
+            if (!e.target.closest('a, .sec-arrow')) sec.set(!sec.open);
+          });
+        }
         var pageArrow = document.createElement('span');
         pageArrow.className = 'toc-arrow sec-arrow';
         pageArrow.textContent = '▶';
@@ -113,13 +128,29 @@
         var anchor = heading.querySelector('.header-link');
         heading.insertBefore(pageArrow, anchor);
         arrows.push(pageArrow);
+        if (toggleHeading) {
+          pageArrow.setAttribute('role', 'button');
+          pageArrow.tabIndex = 0;
+          pageArrow.setAttribute('aria-label', 'Toggle ' + link.textContent.replace(/▶$/, '').trim());
+          pageArrow.setAttribute('aria-controls', body.id);
+          pageArrow.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              if (!e.repeat) sec.set(!sec.open);
+            }
+          });
+        }
       }
 
       var sec = { open: false, heading: heading, body: body };
       sec.set = function (open) {
         sec.open = open;
+        if (toggleHeading && body) {
+          link.setAttribute('aria-expanded', String(open));
+          pageArrow.setAttribute('aria-expanded', String(open));
+        }
         li.dataset.tocOpen = open ? 'true' : 'false';
-        childUl.classList.toggle('toc-open', open);
+        if (childUl) childUl.classList.toggle('toc-open', open);
         arrows.forEach(function (a) { a.classList.toggle('toc-arrow-open', open); });
         if (body) body.classList.toggle('sec-closed', !open);
       };
@@ -158,13 +189,13 @@
       reveal(decodeURIComponent(location.hash.slice(1)));
     });
 
-    // On load (Sunghee, 2026-12-04): the top-level sections are open and
+    // On load the top-level sections open unless explicitly listed, and
     // every year under them is closed, on the page and in the table of
     // contents alike.
     tocMenu.querySelectorAll(':scope > li[data-toc-open]').forEach(function (li) {
       var link = li.querySelector('a');
       var id = link && decodeURIComponent((link.getAttribute('href') || '').replace(/^#/, ''));
-      if (sections[id]) sections[id].set(true);
+      if (sections[id] && !closed.has(id)) sections[id].set(true);
     });
 
     // Arrived with an address like /#sem-2024-jun: open it and go there.
