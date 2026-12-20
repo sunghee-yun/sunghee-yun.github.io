@@ -7,28 +7,33 @@ toc: true
 toc_label: "&nbsp;Table of Contents"
 toc_icon: "fa-solid fa-list"
 toc_sticky: true
+classes: yun-home resonate
 ---
 
-<div class="img-container-justified">
-	<div style="width: 49%; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: 20px 0;">
-		<div style="background-color: #2c3e50; color: white; padding: 10px 15px; font-size: 14px;">
+{% include home-colors.html %}
+{% include resonate-colors.html %}
+<script src="{{ '/assets/js/toc-collapse.js' | relative_url }}" data-fold-open="books artists"></script>
+
+<div class="recordings">
+	<div>
+		<div>
 			<strong>Deep Dive - Sunghee Yun's Intellectual Source Code</strong>
-			<span style="opacity: 0.8;">(33:44)</span>
+			<span class="duration">(33:44)</span>
 		</div>
-		<div style="padding: 10px; background-color: #ecf0f1;">
-			<audio id="podcast-audio-deep-dive-long-01" controls style="width: 100%;">
+		<div>
+			<audio id="podcast-audio-deep-dive-long-01" controls preload="metadata">
 				<source type="audio/mp4" src="https://sungheeyun-podcasts-03.github.io/resource/sungheeyun.github.io/pages/resonate/Deep Dive - Sunghee_Yun_s_Intellectual_Source_Code.m4a">
 				Your browser does not support this audio element.
 			</audio>
 		</div>
 	</div>
-	<div style="width: 49%; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin: 20px 0;">
-		<div style="background-color: #2c3e50; color: white; padding: 10px 15px; font-size: 14px;">
+	<div>
+		<div>
 			<strong>Deep Dive - The Intellectual DNA of Sunghee Yun</strong>
-			<span style="opacity: 0.8;">(20:01)</span>
+			<span class="duration">(20:01)</span>
 		</div>
-		<div style="padding: 10px; background-color: #ecf0f1;">
-			<audio id="podcast-audio-deep-dive-01" controls style="width: 100%;">
+		<div>
+			<audio id="podcast-audio-deep-dive-01" controls preload="metadata">
 				<source type="audio/mp4" src="https://sungheeyun-podcasts-03.github.io/resource/sungheeyun.github.io/pages/resonate/Deep Dive - The_Intellectual_DNA_of_Sunghee_Yun.m4a">
 				Your browser does not support this audio element.
 			</audio>

@@ -1,0 +1,59 @@
+<style>
+.resonate #page-title::before { content:"Books  ·  Music"; }
+.resonate #page-title {
+  font-size:clamp(1.45rem,9cqi,4rem);
+  padding-block:10%;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 170'%3E%3Cg fill='none' stroke-width='1.5'%3E{% for i in (0..24) %}{% assign offset = i | times: 9 %}%3Cpath d='M3 85 C50 {{ i | times: 9 | minus: 23 }} 58 {{ i | times: 9 | minus: 23 }} 110 85 S170 {{ 193 | minus: offset }} 217 85' stroke='%23{% if i < 8 %}ffda73{% elsif i < 16 %}9cecff{% else %}fb9cda{% endif %}'/%3E{% endfor %}%3C/g%3E%3C/svg%3E");
+  background-size:36% auto;
+}
+.resonate .recordings {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));
+  gap:1em;
+}
+.resonate .recordings > div {
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  background:linear-gradient(125deg,#0b3b5c,#096b80);
+  border-radius:14px;
+  color:white;
+  padding:1em;
+  font: 600 .93em/1.4 Montserrat,sans-serif;
+  min-width:0;
+}
+.resonate .recordings > div + div {background:linear-gradient(125deg,#391763,#8e296a)}
+.resonate .recordings .duration {color:#ffda73;white-space:nowrap}
+.resonate .recordings audio {display:block;width:100%;margin-top:1em;height:42px}
+.resonate .page__content h2:is(#books,#artists) {
+  border:0;
+  padding:.64em .85em;
+  color:white;
+  border-radius:11px;
+  background:linear-gradient(115deg,#0e1e58,#08748a);
+  font-size:1.22em;
+  line-height:1.3;
+  margin:1.5em 0 .85em;
+}
+.resonate .page__content h2#artists {background:linear-gradient(115deg,#421766,#b12657)}
+.resonate #books::before {content:"📚  " / ""}
+.resonate #artists::before {content:"🎶  " / ""}
+.resonate .toc__menu a[href="#artists"] {--stripe:#db4078}
+.resonate .sec-arrow:focus-visible {outline:2px solid #ffda73;opacity:1}
+.resonate #books-content > ul {list-style:none;padding:0;margin-left:.55em;border-left:2px solid #2698ab66}
+.resonate #books-content > ul > li {
+  position:relative;
+  padding:0 0 1.25em 1.25em;
+  margin:0;
+  overflow-wrap:anywhere;
+}
+.resonate #books-content > ul > li::before {
+  content:"";position:absolute;left:-7px;top:.38em;
+  width:12px;height:12px;border-radius:50%;background:#21a6b5;
+  box-shadow:0 0 0 4px #21a6b524;
+}
+.resonate #books-content li > a:first-of-type {font-weight:700}
+.resonate #artists-content h3 {border-left:4px solid #cf4682;padding:.35em .65em;background:#cf468212}
+.resonate #artists-content ul {list-style:none;padding-left:.8em}
+.resonate #artists-content i {color:#ed4765}
+</style>
